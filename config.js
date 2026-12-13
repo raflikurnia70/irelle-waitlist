@@ -9,5 +9,5 @@ window.IRELLE_CONFIG = {
   tagline: "A Quiet Kind of Luxury.",
   whatsapp: "",
   instagram: "",
-  endpoint: ""
+  endpoint: "https://script.google.com/macros/s/AKfycbyMO-KU1djheE6K7sQvuhCAJnKABs2LgVs3akD16FBusteyduLA0IMyk6BN43oP7dw2aw/exec"
 };
